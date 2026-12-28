@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360">
+  <rect width="1100" height="360" rx="14" fill="#030712" stroke="rgba(0,255,65,0.45)" stroke-width="1.5"/>
+  <!-- Window Header -->
+  <rect width="1100" height="42" rx="14" fill="#0b1120"/>
+  <rect y="28" width="1100" height="14" fill="#0b1120"/>
+  <line x1="0" y1="42" x2="1100" y2="42" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="24" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="46" cy="21" r="6" fill="#eab308"/>
+  <circle cx="68" cy="21" r="6" fill="#00ff41"/>
+  <text x="95" y="25" font-family="monospace" font-size="13" fill="#94a3b8">root@bhargav15008: ~/portfolio</text>
+  <circle cx="965" cy="21" r="4" fill="#00ff41"/>
+  <text x="977" y="25" font-family="monospace" font-size="12" fill="#00ff41">SSH_CONNECTED</text>
+
+  <!-- Terminal Lines -->
+  <text x="28" y="76" font-family="monospace" font-size="14" fill="#00ff41">BHARGAV15008 // SECURE SHELL v4.2.0 — Session encrypted (AES-256-GCM)</text>
+  <text x="28" y="102" font-family="monospace" font-size="14" fill="#2dd4bf">root@bhargav15008:~# whoami</text>
+  <text x="28" y="128" font-family="monospace" font-size="14" fill="#cbd5e1">Operator : Bhargav Jani (alias: BHARGAV15008)</text>
+  <text x="28" y="150" font-family="monospace" font-size="14" fill="#cbd5e1">Role     : Cybersecurity Specialist | Ethical Hacker | AI/ML Engineer</text>
+  <text x="28" y="172" font-family="monospace" font-size="14" fill="#cbd5e1">GitHub   : https://github.com/BHARGAV15008</text>
+  <text x="28" y="194" font-family="monospace" font-size="14" fill="#cbd5e1">LinkedIn : https://www.linkedin.com/in/bhargav-jani-77334319b</text>
+  <text x="28" y="220" font-family="monospace" font-size="14" fill="#2dd4bf">root@bhargav15008:~# skills</text>
+  <text x="28" y="246" font-family="monospace" font-size="14" fill="#94a3b8">[OFFENSIVE] Burp Suite, Metasploit, Nmap, Ghidra, YARA, BloodHound</text>
+  <text x="28" y="268" font-family="monospace" font-size="14" fill="#94a3b8">[AI / ML]   PyTorch, TensorFlow, Transformers, Scikit-Learn</text>
+  <text x="28" y="290" font-family="monospace" font-size="14" fill="#94a3b8">[SYSTEMS]   Python, Rust, C/C++, TypeScript, Go, Linux Kernel, Docker/K8s</text>
+
+  <!-- Quick Exec Footer -->
+  <line x1="0" y1="312" x2="1100" y2="312" stroke="#1e293b" stroke-width="1"/>
+  <text x="28" y="340" font-family="monospace" font-size="12" fill="#64748b">QUICK_EXEC:</text>
+  <rect x="120" y="323" width="76" height="24" rx="5" fill="#1e293b" stroke="#334155"/>
+  <text x="158" y="339" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff41">$ whoami</text>
+  <rect x="206" y="323" width="136" height="24" rx="5" fill="#1e293b" stroke="#334155"/>
+  <text x="274" y="339" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff41">$ cat profile.json</text>
+  <rect x="352" y="323" width="76" height="24" rx="5" fill="#1e293b" stroke="#334155"/>
+  <text x="390" y="339" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff41">$ skills</text>
+  <rect x="438" y="323" width="106" height="24" rx="5" fill="#1e293b" stroke="#334155"/>
+  <text x="491" y="339" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff41">$ goto tools</text>
+  <rect x="554" y="323" width="66" height="24" rx="5" fill="#1e293b" stroke="#334155"/>
+  <text x="587" y="339" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff41">$ help</text>
+</svg>
