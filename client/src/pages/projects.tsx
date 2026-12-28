@@ -2,34 +2,32 @@ import { useState } from "react";
 import { projects } from "@/lib/constants";
 import ProjectCard from "@/components/projects/project-card";
 import ProjectFilter from "@/components/projects/project-filter";
+import PageHeader from "@/components/layout/page-header";
 
 const Projects = () => {
   const [activeCategory, setActiveCategory] = useState("all");
 
   const categories = [
-    { id: "all", label: "All" },
-    { id: "security", label: "Security" },
-    { id: "networking", label: "Networking" },
+    { id: "all", label: "ALL" },
+    { id: "security", label: "SECURITY" },
+    { id: "networking", label: "NETWORKING" },
     { id: "ai-ml", label: "AI/ML" },
-    { id: "data-science", label: "Data Science" },
-    { id: "systems", label: "Systems" }
+    { id: "data-science", label: "DATA SCIENCE" },
+    { id: "systems", label: "SYSTEMS" },
   ];
 
-  const filteredProjects = activeCategory === "all" 
-    ? projects 
+  const filteredProjects = activeCategory === "all"
+    ? projects
     : projects.filter(project => project.category === activeCategory);
 
   return (
-    <section className="py-20 pt-32 relative z-10">
+    <section className="py-20 pt-36 relative z-10">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-matrix-green font-mono">$</span> Projects Portfolio
-          </h2>
-          <p className="text-xl text-slate-400 max-w-2xl mx-auto">
-            A showcase of cybersecurity tools, AI/ML projects, and security research
-          </p>
-        </div>
+        <PageHeader
+          kicker="Repository Scan"
+          title={<>PROJECTS <span className="text-neon-cyan text-glow-cyan">PORTFOLIO</span></>}
+          description="A showcase of cybersecurity tools, AI/ML projects, and security research"
+        />
 
         <ProjectFilter
           categories={categories}
@@ -37,15 +35,15 @@ const Projects = () => {
           onCategoryChange={setActiveCategory}
         />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
 
         {filteredProjects.length === 0 && (
-          <div className="text-center py-12">
-            <p className="text-slate-400 text-lg">No projects found in this category.</p>
+          <div className="text-center py-12 font-mono text-slate-400">
+            <p className="text-sm tracking-widest">[ NO RECORDS FOUND IN THIS SECTOR ]</p>
           </div>
         )}
       </div>

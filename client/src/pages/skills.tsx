@@ -1,7 +1,41 @@
-import { Card, CardContent } from "@/components/ui/card";
 import { skills, certifications } from "@/lib/constants";
 import SkillProgress from "@/components/skills/skill-progress";
 import CertificationCard from "@/components/skills/certification-card";
+import PageHeader from "@/components/layout/page-header";
+
+const RANKINGS = [
+  {
+    icon: "fa-flag",
+    color: "text-green-400",
+    bg: "bg-green-500/20 border-green-500/30",
+    name: "TryHackMe",
+    sub: "Top 1% Global Ranking",
+    value: "98,247 pts",
+  },
+  {
+    icon: "fa-cube",
+    color: "text-red-400",
+    bg: "bg-red-500/20 border-red-500/30",
+    name: "HackTheBox",
+    sub: "Pro Hacker Rank",
+    value: "47 Boxes",
+  },
+  {
+    icon: "fa-chart-bar",
+    color: "text-blue-400",
+    bg: "bg-blue-500/20 border-blue-500/30",
+    name: "Kaggle",
+    sub: "Expert Level",
+    value: "Bronze Medal",
+  },
+];
+
+const BOUNTY_STATS = [
+  { value: "23", label: "Valid Reports" },
+  { value: "$12,450", label: "Total Bounties" },
+  { value: "7", label: "Critical Vulns" },
+  { value: "15", label: "Programs" },
+];
 
 const Skills = () => {
   const programmingSkills = skills.filter(s => s.category === "programming");
@@ -9,171 +43,139 @@ const Skills = () => {
   const aiMlSkills = skills.filter(s => s.category === "ai-ml");
 
   return (
-    <section className="py-20 pt-32 relative z-10">
+    <section className="py-20 pt-36 relative z-10">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-matrix-green font-mono">$</span> Skills & Expertise
-          </h2>
-          <p className="text-xl text-slate-400 max-w-2xl mx-auto">
-            Technical proficiencies across cybersecurity, networking, AI/ML, and data science
-          </p>
-        </div>
+        <PageHeader
+          kicker="Capability Matrix"
+          title={<>SKILLS <span className="text-neon-cyan text-glow-cyan">& EXPERTISE</span></>}
+          description="Technical proficiencies across cybersecurity, networking, AI/ML, and data science"
+        />
 
-        <div className="grid lg:grid-cols-2 gap-12">
+        <div className="grid lg:grid-cols-2 gap-8">
           {/* Technical Skills */}
           <div>
-            <h3 className="text-2xl font-semibold mb-8 text-matrix-green">Technical Skills</h3>
-            
-            <div className="space-y-6">
+            <h3 className="font-hud text-sm tracking-[0.3em] text-matrix-green text-glow-green mb-6 uppercase flex items-center gap-2">
+              <span className="w-2 h-2 bg-matrix-green animate-pulse" />
+              // Technical Skills
+            </h3>
+
+            <div className="space-y-5">
               {/* Programming Languages */}
-              <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
-                <CardContent className="p-6">
-                  <h4 className="font-semibold mb-4 flex items-center">
-                    <i className="fas fa-code text-blue-400 mr-2"></i>
-                    Programming Languages
-                  </h4>
-                  <div className="space-y-3">
-                    {programmingSkills.map((skill, index) => (
-                      <SkillProgress key={index} skill={skill} />
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-code text-blue-400 mr-2.5"></i>
+                  Programming Languages
+                </h4>
+                <div className="space-y-4">
+                  {programmingSkills.map((skill, index) => (
+                    <SkillProgress key={index} skill={skill} />
+                  ))}
+                </div>
+              </div>
 
               {/* Security Tools */}
-              <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
-                <CardContent className="p-6">
-                  <h4 className="font-semibold mb-4 flex items-center">
-                    <i className="fas fa-shield-alt text-red-400 mr-2"></i>
-                    Security Tools
-                  </h4>
-                  <div className="grid grid-cols-2 gap-3">
-                    {securitySkills.map((skill, index) => (
-                      <div key={index} className="flex items-center space-x-2">
-                        <div className="w-2 h-2 bg-matrix-green rounded-full"></div>
-                        <span className="text-sm">{skill.name}</span>
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-shield-alt text-red-400 mr-2.5"></i>
+                  Security Tools
+                </h4>
+                <div className="grid grid-cols-2 gap-3">
+                  {securitySkills.map((skill, index) => (
+                    <div key={index} className="flex items-center space-x-2 font-mono text-sm text-slate-300">
+                      <div className="w-1.5 h-1.5 bg-matrix-green rounded-full shadow-[0_0_6px_rgba(0,255,65,0.8)]"></div>
+                      <span>{skill.name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
 
               {/* AI/ML Technologies */}
-              <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
-                <CardContent className="p-6">
-                  <h4 className="font-semibold mb-4 flex items-center">
-                    <i className="fas fa-brain text-purple-400 mr-2"></i>
-                    AI/ML Technologies
-                  </h4>
-                  <div className="grid grid-cols-2 gap-3">
-                    {aiMlSkills.map((skill, index) => (
-                      <div key={index} className="flex items-center space-x-2">
-                        <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
-                        <span className="text-sm">{skill.name}</span>
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-brain text-purple-400 mr-2.5"></i>
+                  AI/ML Technologies
+                </h4>
+                <div className="grid grid-cols-2 gap-3">
+                  {aiMlSkills.map((skill, index) => (
+                    <div key={index} className="flex items-center space-x-2 font-mono text-sm text-slate-300">
+                      <div className="w-1.5 h-1.5 bg-purple-400 rounded-full shadow-[0_0_6px_rgba(192,132,252,0.8)]"></div>
+                      <span>{skill.name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
 
           {/* Certifications & Achievements */}
           <div>
-            <h3 className="text-2xl font-semibold mb-8 text-matrix-green">Certifications & Achievements</h3>
-            
-            <div className="space-y-6">
+            <h3 className="font-hud text-sm tracking-[0.3em] text-neon-cyan text-glow-cyan mb-6 uppercase flex items-center gap-2">
+              <span className="w-2 h-2 bg-neon-cyan animate-pulse" />
+              // Certifications & Achievements
+            </h3>
+
+            <div className="space-y-5">
               {/* Security Certifications */}
-              <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
-                <CardContent className="p-6">
-                  <h4 className="font-semibold mb-4 flex items-center">
-                    <i className="fas fa-certificate text-yellow-400 mr-2"></i>
-                    Security Certifications
-                  </h4>
-                  <div className="space-y-4">
-                    {certifications.map((cert, index) => (
-                      <CertificationCard key={index} certification={cert} />
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-certificate text-yellow-400 mr-2.5"></i>
+                  Security Certifications
+                </h4>
+                <div className="space-y-3">
+                  {certifications.map((cert, index) => (
+                    <CertificationCard key={index} certification={cert} />
+                  ))}
+                </div>
+              </div>
 
               {/* Platform Rankings */}
-              <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
-                <CardContent className="p-6">
-                  <h4 className="font-semibold mb-4 flex items-center">
-                    <i className="fas fa-trophy text-yellow-400 mr-2"></i>
-                    Platform Rankings
-                  </h4>
-                  <div className="space-y-4">
-                    <div className="flex items-center justify-between">
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-trophy text-yellow-400 mr-2.5"></i>
+                  Platform Rankings
+                </h4>
+                <div className="space-y-4">
+                  {RANKINGS.map((rank) => (
+                    <div key={rank.name} className="flex items-center justify-between">
                       <div className="flex items-center space-x-3">
-                        <div className="w-8 h-8 bg-green-500/20 rounded flex items-center justify-center">
-                          <i className="fas fa-flag text-green-400 text-sm"></i>
+                        <div className={`w-9 h-9 clip-cyber-sm border flex items-center justify-center ${rank.bg}`}>
+                          <i className={`fas ${rank.icon} ${rank.color} text-sm`}></i>
                         </div>
                         <div>
-                          <div className="font-medium">TryHackMe</div>
-                          <div className="text-sm text-slate-400">Top 1% Global Ranking</div>
+                          <div className="font-medium font-hud tracking-wide">{rank.name}</div>
+                          <div className="text-xs text-slate-400">{rank.sub}</div>
                         </div>
                       </div>
-                      <div className="text-matrix-green font-semibold">98,247 pts</div>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center space-x-3">
-                        <div className="w-8 h-8 bg-red-500/20 rounded flex items-center justify-center">
-                          <i className="fas fa-cube text-red-400 text-sm"></i>
-                        </div>
-                        <div>
-                          <div className="font-medium">HackTheBox</div>
-                          <div className="text-sm text-slate-400">Pro Hacker Rank</div>
-                        </div>
+                      <div className="text-matrix-green font-hud font-semibold text-sm text-glow-green">
+                        {rank.value}
                       </div>
-                      <div className="text-matrix-green font-semibold">47 Boxes</div>
                     </div>
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center space-x-3">
-                        <div className="w-8 h-8 bg-blue-500/20 rounded flex items-center justify-center">
-                          <i className="fas fa-chart-bar text-blue-400 text-sm"></i>
-                        </div>
-                        <div>
-                          <div className="font-medium">Kaggle</div>
-                          <div className="text-sm text-slate-400">Expert Level</div>
-                        </div>
-                      </div>
-                      <div className="text-matrix-green font-semibold">Bronze Medal</div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
+                  ))}
+                </div>
+              </div>
 
               {/* Bug Bounty Stats */}
-              <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
-                <CardContent className="p-6">
-                  <h4 className="font-semibold mb-4 flex items-center">
-                    <i className="fas fa-bug text-red-400 mr-2"></i>
-                    Bug Bounty Statistics
-                  </h4>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="text-center p-3 bg-cyber-darker rounded-lg border border-slate-600">
-                      <div className="text-2xl font-bold text-matrix-green mb-1">23</div>
-                      <div className="text-sm text-slate-400">Valid Reports</div>
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-bug text-red-400 mr-2.5"></i>
+                  Bug Bounty Statistics
+                </h4>
+                <div className="grid grid-cols-2 gap-3">
+                  {BOUNTY_STATS.map((stat) => (
+                    <div
+                      key={stat.label}
+                      className="text-center p-4 bg-cyber-darker clip-cyber-sm border border-slate-800 hover:border-matrix-green/40 transition-colors"
+                    >
+                      <div className="text-2xl font-bold font-hud text-matrix-green text-glow-green mb-1">
+                        {stat.value}
+                      </div>
+                      <div className="text-[11px] font-mono text-slate-400 tracking-wider uppercase">
+                        {stat.label}
+                      </div>
                     </div>
-                    <div className="text-center p-3 bg-cyber-darker rounded-lg border border-slate-600">
-                      <div className="text-2xl font-bold text-matrix-green mb-1">$12,450</div>
-                      <div className="text-sm text-slate-400">Total Bounties</div>
-                    </div>
-                    <div className="text-center p-3 bg-cyber-darker rounded-lg border border-slate-600">
-                      <div className="text-2xl font-bold text-matrix-green mb-1">7</div>
-                      <div className="text-sm text-slate-400">Critical Vulns</div>
-                    </div>
-                    <div className="text-center p-3 bg-cyber-darker rounded-lg border border-slate-600">
-                      <div className="text-2xl font-bold text-matrix-green mb-1">15</div>
-                      <div className="text-sm text-slate-400">Programs</div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </div>
