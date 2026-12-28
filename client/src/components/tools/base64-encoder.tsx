@@ -42,10 +42,10 @@ const Base64Encoder = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
+    <Card className="card-cyber clip-cyber">
       <CardContent className="p-6">
         <div className="flex items-center mb-4">
-          <div className="w-10 h-10 bg-cyan-500/20 rounded-lg flex items-center justify-center mr-3">
+          <div className="w-10 h-10 bg-cyan-500/20 clip-cyber-sm flex items-center justify-center mr-3">
             <i className="fas fa-code text-cyan-400"></i>
           </div>
           <h3 className="text-xl font-semibold">Base64 Encode/Decode</h3>
@@ -75,7 +75,7 @@ const Base64Encoder = () => {
               Decode
             </Button>
           </div>
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-3 font-mono text-sm min-h-[80px]">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-3 font-mono text-sm min-h-[80px]">
             {error && <div className="text-red-400">{error}</div>}
             {result && <div className="text-matrix-green break-all">{result}</div>}
             {!result && !error && (

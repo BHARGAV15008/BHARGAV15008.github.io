@@ -28,10 +28,10 @@ const HashGenerator = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
+    <Card className="card-cyber clip-cyber">
       <CardContent className="p-6">
         <div className="flex items-center mb-4">
-          <div className="w-10 h-10 bg-purple-500/20 rounded-lg flex items-center justify-center mr-3">
+          <div className="w-10 h-10 bg-purple-500/20 clip-cyber-sm flex items-center justify-center mr-3">
             <i className="fas fa-hashtag text-purple-400"></i>
           </div>
           <h3 className="text-xl font-semibold">Hash Generator</h3>
@@ -63,7 +63,7 @@ const HashGenerator = () => {
           >
             Generate Hash
           </Button>
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-3 font-mono text-sm break-all">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-3 font-mono text-sm break-all">
             {error && <div className="text-red-400">{error}</div>}
             {result && <div className="text-matrix-green">{result}</div>}
             {!result && !error && (

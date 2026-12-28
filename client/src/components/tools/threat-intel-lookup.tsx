@@ -252,11 +252,11 @@ const ThreatIntelLookup = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700" data-testid="threat-intel-card">
+    <Card className="card-cyber clip-cyber" data-testid="threat-intel-card">
       <CardContent className="p-6">
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center">
-            <div className="w-10 h-10 bg-purple-500/20 rounded-lg flex items-center justify-center mr-3">
+            <div className="w-10 h-10 bg-purple-500/20 clip-cyber-sm flex items-center justify-center mr-3">
               <i className="fas fa-shield-virus text-purple-400"></i>
             </div>
             <div>
@@ -317,7 +317,7 @@ const ThreatIntelLookup = () => {
             {isLoading ? <><i className="fas fa-spinner fa-spin mr-2"></i>Querying 10 Sources...</> : <><i className="fas fa-search mr-2"></i>Lookup Threat Intelligence</>}
           </Button>
           
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-4 min-h-[400px] max-h-[600px] overflow-y-auto" data-testid="intel-results">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-4 min-h-[400px] max-h-[600px] overflow-y-auto" data-testid="intel-results">
             {error && (
               <div className="text-red-400 text-sm font-mono bg-red-500/10 border border-red-500/30 rounded p-3">
                 <i className="fas fa-exclamation-triangle mr-2"></i>
@@ -381,7 +381,7 @@ const ThreatIntelLookup = () => {
 
                 {/* Threat Actor Attribution */}
                 {results.threatActor && (
-                  <div className="bg-red-500/10 border border-red-500/30 rounded-lg p-3">
+                  <div className="bg-red-500/10 border border-red-500/30 clip-cyber-sm p-3">
                     <div className="flex items-center mb-2">
                       <i className="fas fa-users-cog text-red-400 mr-2"></i>
                       <h5 className="font-semibold text-red-400">Threat Actor Attribution</h5>
@@ -526,7 +526,7 @@ const ThreatIntelLookup = () => {
                   Auto-detects: IP, Domain, URL, Email, File Hash
                 </div>
                 <div className="max-w-md mx-auto space-y-2">
-                  <div className="bg-blue-500/10 border border-blue-500/30 rounded-lg p-2 text-left">
+                  <div className="bg-blue-500/10 border border-blue-500/30 clip-cyber-sm p-2 text-left">
                     <div className="flex items-center text-blue-400 text-xs mb-1">
                       <i className="fas fa-database mr-2"></i>
                       <span className="font-semibold">10+ Threat Intel Sources</span>
@@ -535,7 +535,7 @@ const ThreatIntelLookup = () => {
                       VirusTotal, AbuseIPDB, AlienVault OTX, Shodan, and more
                     </p>
                   </div>
-                  <div className="bg-purple-500/10 border border-purple-500/30 rounded-lg p-2 text-left">
+                  <div className="bg-purple-500/10 border border-purple-500/30 clip-cyber-sm p-2 text-left">
                     <div className="flex items-center text-purple-400 text-xs mb-1">
                       <i className="fas fa-crosshairs mr-2"></i>
                       <span className="font-semibold">MITRE ATT&CK Mapping</span>

@@ -263,11 +263,11 @@ const NetworkScanner = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700 col-span-2" data-testid="network-scanner-card">
+    <Card className="card-cyber clip-cyber col-span-2" data-testid="network-scanner-card">
       <CardContent className="p-6">
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center">
-            <div className="w-10 h-10 bg-orange-500/20 rounded-lg flex items-center justify-center mr-3">
+            <div className="w-10 h-10 bg-orange-500/20 clip-cyber-sm flex items-center justify-center mr-3">
               <i className="fas fa-radar text-orange-400"></i>
             </div>
             <div>
@@ -348,7 +348,7 @@ const NetworkScanner = () => {
           )}
 
           {metrics && (
-            <div className="grid grid-cols-4 gap-3 p-3 bg-cyber-light/20 rounded-lg border border-slate-600">
+            <div className="grid grid-cols-4 gap-3 p-3 bg-cyber-light/20 clip-cyber-sm border border-slate-600">
               <div className="text-center">
                 <div className="text-2xl font-bold text-green-400" data-testid="metric-open-ports">{metrics.openPorts}</div>
                 <div className="text-xs text-slate-400">Open</div>
@@ -376,7 +376,7 @@ const NetworkScanner = () => {
             </div>
           )}
           
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-4 max-h-[450px] overflow-y-auto" data-testid="scan-results">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-4 max-h-[450px] overflow-y-auto" data-testid="scan-results">
             {results.length > 0 ? (
               <div className="space-y-2">
                 <div className="text-xs font-mono text-matrix-green mb-3">
@@ -427,7 +427,7 @@ const NetworkScanner = () => {
                   Supports TCP SYN, TCP Connect, UDP, and Comprehensive scans
                 </div>
                 <div className="max-w-md mx-auto space-y-2">
-                  <div className="bg-blue-500/10 border border-blue-500/30 rounded-lg p-2 text-left">
+                  <div className="bg-blue-500/10 border border-blue-500/30 clip-cyber-sm p-2 text-left">
                     <div className="flex items-center text-blue-400 text-xs mb-1">
                       <i className="fas fa-shield-alt mr-2"></i>
                       <span className="font-semibold">CVE Detection Enabled</span>
@@ -436,7 +436,7 @@ const NetworkScanner = () => {
                       Automatically identifies known vulnerabilities in detected services
                     </p>
                   </div>
-                  <div className="bg-yellow-500/10 border border-yellow-500/30 rounded-lg p-2 text-left">
+                  <div className="bg-yellow-500/10 border border-yellow-500/30 clip-cyber-sm p-2 text-left">
                     <div className="flex items-center text-yellow-400 text-xs mb-1">
                       <i className="fas fa-exclamation-triangle mr-2"></i>
                       <span className="font-semibold">Authorization Required</span>

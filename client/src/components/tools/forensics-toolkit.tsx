@@ -132,10 +132,10 @@ const ForensicsToolkit = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700 col-span-2">
+    <Card className="card-cyber clip-cyber col-span-2">
       <CardContent className="p-6">
         <div className="flex items-center mb-4">
-          <div className="w-10 h-10 bg-indigo-500/20 rounded-lg flex items-center justify-center mr-3">
+          <div className="w-10 h-10 bg-indigo-500/20 clip-cyber-sm flex items-center justify-center mr-3">
             <i className="fas fa-search text-indigo-400"></i>
           </div>
           <h3 className="text-xl font-semibold">Digital Forensics Toolkit</h3>
@@ -178,7 +178,7 @@ const ForensicsToolkit = () => {
             {isAnalyzing ? "Analyzing Evidence..." : "Run Forensics Analysis"}
           </Button>
           
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-4 max-h-96 overflow-y-auto">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-4 max-h-96 overflow-y-auto">
             {results.length > 0 ? (
               <div className="space-y-3">
                 <div className="text-xs font-mono text-matrix-green mb-4 border-b border-slate-600 pb-2">
@@ -224,7 +224,7 @@ const ForensicsToolkit = () => {
             )}
           </div>
 
-          <div className="bg-blue-500/10 border border-blue-500/30 rounded-lg p-3">
+          <div className="bg-blue-500/10 border border-blue-500/30 clip-cyber-sm p-3">
             <div className="flex items-center text-blue-400 text-sm">
               <i className="fas fa-info-circle mr-2"></i>
               <span className="font-semibold">Chain of Custody</span>

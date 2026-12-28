@@ -15,10 +15,10 @@ const SQLiGenerator = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
+    <Card className="card-cyber clip-cyber">
       <CardContent className="p-6">
         <div className="flex items-center mb-4">
-          <div className="w-10 h-10 bg-red-500/20 rounded-lg flex items-center justify-center mr-3">
+          <div className="w-10 h-10 bg-red-500/20 clip-cyber-sm flex items-center justify-center mr-3">
             <i className="fas fa-database text-red-400"></i>
           </div>
           <h3 className="text-xl font-semibold">SQLi Payload Generator</h3>
@@ -58,7 +58,7 @@ const SQLiGenerator = () => {
             Generate Payload
           </Button>
           
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-3 font-mono text-sm min-h-[80px]">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-3 font-mono text-sm min-h-[80px]">
             {payload ? (
               <div className="text-red-400 break-all">{payload}</div>
             ) : (
@@ -67,7 +67,7 @@ const SQLiGenerator = () => {
           </div>
           
           {payload && (
-            <div className="bg-yellow-500/10 border border-yellow-500/30 rounded-lg p-3">
+            <div className="bg-yellow-500/10 border border-yellow-500/30 clip-cyber-sm p-3">
               <div className="flex items-center text-yellow-400 text-sm">
                 <i className="fas fa-exclamation-triangle mr-2"></i>
                 <span className="font-semibold">Warning:</span>

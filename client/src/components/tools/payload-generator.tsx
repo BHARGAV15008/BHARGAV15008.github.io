@@ -242,11 +242,11 @@ const PayloadGenerator = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700 col-span-2" data-testid="payload-generator-card">
+    <Card className="card-cyber clip-cyber col-span-2" data-testid="payload-generator-card">
       <CardContent className="p-6">
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center">
-            <div className="w-10 h-10 bg-red-500/20 rounded-lg flex items-center justify-center mr-3">
+            <div className="w-10 h-10 bg-red-500/20 clip-cyber-sm flex items-center justify-center mr-3">
               <i className="fas fa-bomb text-red-400"></i>
             </div>
             <div>
@@ -362,7 +362,7 @@ const PayloadGenerator = () => {
               Generate Payload
             </Button>
             
-            <div className="bg-cyber-darker border border-slate-600 rounded-lg p-4 min-h-[200px] relative" data-testid="payload-output">
+            <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-4 min-h-[200px] relative" data-testid="payload-output">
               {payload ? (
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
@@ -434,7 +434,7 @@ const PayloadGenerator = () => {
             </div>
 
             <div className="space-y-2">
-              <div className="bg-yellow-500/10 border border-yellow-500/30 rounded-lg p-3">
+              <div className="bg-yellow-500/10 border border-yellow-500/30 clip-cyber-sm p-3">
                 <div className="flex items-center text-yellow-400 text-sm mb-1">
                   <i className="fas fa-exclamation-triangle mr-2"></i>
                   <span className="font-semibold">OPSEC Considerations</span>
@@ -447,7 +447,7 @@ const PayloadGenerator = () => {
                   {obfuscation === "amsi-bypass" && <li className="text-orange-400 font-semibold">AMSI bypass may trigger behavioral detection</li>}
                 </ul>
               </div>
-              <div className="bg-red-500/10 border border-red-500/30 rounded-lg p-3">
+              <div className="bg-red-500/10 border border-red-500/30 clip-cyber-sm p-3">
                 <div className="flex items-center text-red-400 text-sm mb-1">
                   <i className="fas fa-shield-alt mr-2"></i>
                   <span className="font-semibold">Authorized Use Only</span>
@@ -464,7 +464,7 @@ const PayloadGenerator = () => {
             {payloadTemplates.map((template) => (
               <div
                 key={template.id}
-                className="bg-cyber-darker border border-slate-600 rounded-lg p-4 hover:border-matrix-green transition-colors cursor-pointer"
+                className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-4 hover:border-matrix-green transition-colors cursor-pointer"
                 onClick={() => {
                   setPayloadType(template.category.toLowerCase().includes("reverse") ? "reverse-shell" : "web-shell");
                   setPlatform(template.platforms[0]);

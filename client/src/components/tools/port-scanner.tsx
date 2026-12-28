@@ -72,10 +72,10 @@ const PortScanner = () => {
   };
 
   return (
-    <Card className="bg-cyber-light/50 backdrop-blur-sm border-slate-700">
+    <Card className="card-cyber clip-cyber">
       <CardContent className="p-6">
         <div className="flex items-center mb-4">
-          <div className="w-10 h-10 bg-red-500/20 rounded-lg flex items-center justify-center mr-3">
+          <div className="w-10 h-10 bg-red-500/20 clip-cyber-sm flex items-center justify-center mr-3">
             <i className="fas fa-search text-red-400"></i>
           </div>
           <h3 className="text-xl font-semibold">Port Scanner</h3>
@@ -111,7 +111,7 @@ const PortScanner = () => {
           >
             {isScanning ? "Scanning..." : "Start Scan"}
           </Button>
-          <div className="bg-cyber-darker border border-slate-600 rounded-lg p-3 min-h-[100px] max-h-[200px] overflow-y-auto">
+          <div className="bg-cyber-darker border border-slate-600 clip-cyber-sm p-3 min-h-[100px] max-h-[200px] overflow-y-auto">
             {error && (
               <div className="text-red-400 text-sm font-mono">{error}</div>
             )}
