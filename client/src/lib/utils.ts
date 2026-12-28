@@ -1,20 +1,27 @@
 import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
+import SparkMD5 from "spark-md5"
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+function decodeBase64Url(str: string): string {
+  const base64 = str.replace(/-/g, '+').replace(/_/g, '/');
+  const padded = base64.padEnd(base64.length + ((4 - (base64.length % 4)) % 4), '=');
+  return decodeBase64(padded);
+}
+
 export function decodeJWT(token: string) {
   try {
-    // Browser-compatible JWT decoding
-    const parts = token.split('.');
+    // Browser-compatible JWT decoding with base64url padding & UTF-8 support
+    const parts = token.trim().split('.');
     if (parts.length !== 3) {
       throw new Error("Invalid JWT token format");
     }
 
-    const header = JSON.parse(atob(parts[0].replace(/-/g, '+').replace(/_/g, '/')));
-    const payload = JSON.parse(atob(parts[1].replace(/-/g, '+').replace(/_/g, '/')));
+    const header = JSON.parse(decodeBase64Url(parts[0]));
+    const payload = JSON.parse(decodeBase64Url(parts[1]));
     const signature = parts[2];
 
     return {
@@ -29,15 +36,17 @@ export function decodeJWT(token: string) {
 
 export async function generateHash(input: string, algorithm: string) {
   try {
+    const algo = algorithm.toLowerCase();
+    if (algo === 'md5') {
+      return SparkMD5.hash(input);
+    }
+
     // Browser-compatible hashing using Web Crypto API
     const encoder = new TextEncoder();
     const data = encoder.encode(input);
     
     let hashAlgorithm: string;
-    switch (algorithm.toLowerCase()) {
-      case 'md5':
-        // MD5 is not supported by Web Crypto API, fallback to a simple hash
-        return await simpleHash(input, 'MD5');
+    switch (algo) {
       case 'sha1':
         hashAlgorithm = 'SHA-1';
         break;
@@ -59,20 +68,14 @@ export async function generateHash(input: string, algorithm: string) {
   }
 }
 
-// Simple hash function for MD5 fallback (not cryptographically secure, for demo only)
-async function simpleHash(str: string, algorithm: string): Promise<string> {
-  let hash = 0;
-  for (let i = 0; i < str.length; i++) {
-    const char = str.charCodeAt(i);
-    hash = ((hash << 5) - hash) + char;
-    hash = hash & hash; // Convert to 32-bit integer
-  }
-  return Math.abs(hash).toString(16).padStart(8, '0') + algorithm.toLowerCase();
-}
-
 export function encodeBase64(input: string) {
   try {
-    return btoa(input);
+    const bytes = new TextEncoder().encode(input);
+    let binary = '';
+    for (let i = 0; i < bytes.length; i++) {
+      binary += String.fromCharCode(bytes[i]);
+    }
+    return btoa(binary);
   } catch (error) {
     throw new Error("Failed to encode Base64");
   }
@@ -80,7 +83,12 @@ export function encodeBase64(input: string) {
 
 export function decodeBase64(input: string) {
   try {
-    return atob(input);
+    const binary = atob(input.trim());
+    const bytes = new Uint8Array(binary.length);
+    for (let i = 0; i < binary.length; i++) {
+      bytes[i] = binary.charCodeAt(i);
+    }
+    return new TextDecoder().decode(bytes);
   } catch (error) {
     throw new Error("Failed to decode Base64");
   }

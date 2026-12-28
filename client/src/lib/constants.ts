@@ -7,7 +7,7 @@ export const projects: Project[] = [
     description: "Advanced automated web application security scanner that detects SQLi, XSS, CSRF, XXE, SSRF, and 50+ other vulnerabilities using machine learning-enhanced detection algorithms.",
     category: "security",
     technologies: ["Python", "TensorFlow", "Selenium", "BeautifulSoup", "Nmap", "SQLmap"],
-    githubUrl: "https://github.com/example/vulnscanner-pro",
+    githubUrl: "https://github.com/BHARGAV15008/vulnscanner-pro",
     demoUrl: "https://vulnscanner-demo.com",
     stars: 247,
     featured: true
@@ -18,7 +18,7 @@ export const projects: Project[] = [
     description: "Advanced network traffic analyzer with AI-powered threat detection, real-time packet inspection, and automated incident response capabilities.",
     category: "networking",
     technologies: ["React", "Python", "Scapy", "TensorFlow", "Redis", "Docker"],
-    githubUrl: "https://github.com/example/nettracker",
+    githubUrl: "https://github.com/BHARGAV15008/nettracker",
     demoUrl: "https://nettracker-demo.com",
     stars: 189,
     featured: true
@@ -29,7 +29,7 @@ export const projects: Project[] = [
     description: "Enterprise-grade phishing detection system with 99.2% accuracy using deep learning, URL analysis, and real-time threat intelligence integration.",
     category: "ai-ml",
     technologies: ["PyTorch", "BERT", "FastAPI", "Redis", "Elasticsearch", "Kubernetes"],
-    githubUrl: "https://github.com/example/phishguard-ai",
+    githubUrl: "https://github.com/BHARGAV15008/phishguard-ai",
     demoUrl: "https://phishguard-api.com",
     stars: 456,
     featured: true
@@ -40,7 +40,7 @@ export const projects: Project[] = [
     description: "Real-time threat intelligence platform analyzing 10M+ IoCs daily with predictive analytics and automated threat hunting capabilities.",
     category: "data-science",
     technologies: ["Python", "Apache Kafka", "ClickHouse", "React", "D3.js", "TensorFlow"],
-    githubUrl: "https://github.com/example/cyberthreat-analytics",
+    githubUrl: "https://github.com/BHARGAV15008/cyberthreat-analytics",
     demoUrl: "https://cyberthreat-dashboard.com",
     stars: 312,
     featured: true
@@ -51,7 +51,7 @@ export const projects: Project[] = [
     description: "High-performance GPU-accelerated hash cracking framework supporting 15+ algorithms with distributed computing and rainbow table optimization.",
     category: "security",
     technologies: ["CUDA", "Python", "OpenCL", "Redis", "MongoDB"],
-    githubUrl: "https://github.com/example/cryptobreaker",
+    githubUrl: "https://github.com/BHARGAV15008/cryptobreaker",
     stars: 178,
     featured: false
   },
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     description: "Advanced security-focused shell with built-in YARA scanning, behavioral analysis, sandboxing, and real-time threat detection.",
     category: "systems",
     technologies: ["C++", "Rust", "YARA", "eBPF", "Linux Kernel"],
-    githubUrl: "https://github.com/example/shellcraft",
+    githubUrl: "https://github.com/BHARGAV15008/shellcraft",
     stars: 134,
     featured: false
   },
@@ -71,7 +71,7 @@ export const projects: Project[] = [
     description: "Deep learning-based malware detection system using CNN and static/dynamic analysis with 98.7% detection rate across 50+ malware families.",
     category: "ai-ml",
     technologies: ["PyTorch", "Cuckoo Sandbox", "YARA", "Docker", "PostgreSQL"],
-    githubUrl: "https://github.com/example/malware-classifier",
+    githubUrl: "https://github.com/BHARGAV15008/malware-classifier",
     stars: 267,
     featured: true
   },
@@ -81,7 +81,7 @@ export const projects: Project[] = [
     description: "Advanced cryptocurrency transaction analysis and forensics platform for law enforcement and compliance teams.",
     category: "security",
     technologies: ["Python", "Neo4j", "React", "Bitcoin Core", "Ethereum"],
-    githubUrl: "https://github.com/example/blockchain-forensics",
+    githubUrl: "https://github.com/BHARGAV15008/blockchain-forensics",
     stars: 198,
     featured: false
   },
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     description: "Distributed honeypot system with machine learning-based attack classification and automated threat intelligence generation.",
     category: "networking",
     technologies: ["Python", "Docker", "ELK Stack", "Suricata", "Zeek"],
-    githubUrl: "https://github.com/example/honeypot-network",
+    githubUrl: "https://github.com/BHARGAV15008/honeypot-network",
     stars: 145,
     featured: false
   },
@@ -101,7 +101,7 @@ export const projects: Project[] = [
     description: "Post-quantum cryptography implementation with lattice-based algorithms and performance optimization for embedded systems.",
     category: "security",
     technologies: ["C", "Assembly", "NIST PQC", "OpenSSL", "ARM"],
-    githubUrl: "https://github.com/example/quantum-crypto",
+    githubUrl: "https://github.com/BHARGAV15008/quantum-crypto",
     stars: 89,
     featured: false
   }
