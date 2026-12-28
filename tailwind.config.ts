@@ -63,11 +63,17 @@ export default {
       fontFamily: {
         sans: ["var(--font-sans)"],
         mono: ["var(--font-mono)"],
+        hud: ["var(--font-hud)"],
+        display: ["var(--font-sans)"],
       },
       animation: {
         "typing": "typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite",
         "glow": "glow 2s ease-in-out infinite alternate",
         "matrix": "matrix 20s linear infinite",
+        "glitch": "glitch-slice 4s infinite linear alternate-reverse",
+        "flicker": "data-flicker 6s linear infinite",
+        "pulse-ring": "pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "scan-sweep": "scan-move 7s linear infinite",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
