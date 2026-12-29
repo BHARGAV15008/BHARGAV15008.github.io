@@ -31,9 +31,13 @@ jobs:
         run: npm ci
 
       - name: Build static site for GitHub Pages
-        env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-        run: npx vite build && cp dist/public/index.html dist/public/404.html
+        run: |
+          if [ "${{ github.event.repository.name }}" = "${{ github.repository_owner }}.github.io" ]; then
+            export VITE_BASE_PATH="/"
+          else
+            export VITE_BASE_PATH="/${{ github.event.repository.name }}/"
+          fi
+          npx vite build && cp dist/public/index.html dist/public/404.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
