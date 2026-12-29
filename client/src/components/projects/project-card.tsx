@@ -87,10 +87,10 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             </a>
           )}
         </div>
-        <div className="flex items-center text-slate-400 text-xs font-mono">
+        {/* <div className="flex items-center text-slate-400 text-xs font-mono">
           <i className="fas fa-star text-yellow-400 mr-1.5"></i>
           <span>{project.stars}</span>
-        </div>
+        </div> */}
       </div>
     </div>
   );
