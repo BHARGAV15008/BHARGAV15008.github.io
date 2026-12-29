@@ -3,9 +3,9 @@ import { Link } from "wouter";
 import InteractiveTerminal from "@/components/sections/interactive-terminal";
 
 const STATS = [
-  { label: "VULNS FOUND", value: "150+", icon: "fa-bug" },
-  { label: "CVE CREDITS", value: "12", icon: "fa-shield-alt" },
-  { label: "HALLS OF FAME", value: "25+", icon: "fa-trophy" },
+  { label: "VULNS FOUND", value: "50+", icon: "fa-bug" },
+  { label: "PKTS ANALYZED", value: "9.45M+", icon: "fa-network-wired" },
+  { label: "SOC TESTS", value: "398", icon: "fa-shield-alt" },
   { label: "UPTIME", value: "99.9%", icon: "fa-server" },
 ];
 
@@ -44,9 +44,9 @@ const Hero = () => {
             <span className="text-slate-700">│</span>
             <span>NODE: <span className="text-neon-cyan">BHARGAV15008</span></span>
             <span className="text-slate-700">│</span>
-            <span>ACCESS: <span className="text-warning-orange text-glow-red">ROOT</span></span>
+            <span>IFACE: <span className="text-matrix-green">wg0 / eth0</span></span>
             <span className="text-slate-700 hidden sm:inline">│</span>
-            <span className="hidden sm:inline">CLEARANCE: <span className="text-matrix-green">LEVEL-5</span></span>
+            <span className="hidden sm:inline">LAB: <span className="text-warning-orange">IIIT-DELHI</span></span>
           </div>
 
           <div className="mb-8">
@@ -70,19 +70,19 @@ const Hero = () => {
             <div className="font-mono text-base md:text-xl text-slate-400 mb-6 flex flex-wrap items-baseline justify-center gap-x-1">
               <span className="text-code-blue">$ whoami --roles</span>
               <span className="text-slate-600">→</span>
-              <span className="text-warning-orange">PenetrationTester</span>
+              <span className="text-warning-orange">NetSecEngineer</span>
               <span className="text-slate-600">,</span>
-              <span className="text-neon-cyan">BugBountyHunter</span>
+              <span className="text-neon-cyan">PenetrationTester</span>
               <span className="text-slate-600">,</span>
-              <span className="text-matrix-green text-glow-green">AIEngineer</span>
+              <span className="text-matrix-green text-glow-green">AIMLEngineer</span>
             </div>
 
             {/* Divider */}
             <div className="telemetry-divider w-2/3 mx-auto mb-6" />
 
             <p className="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed font-light">
-              <span className="text-matrix-green font-mono">[</span> Securing systems through
-              ethical hacking <span className="text-neon-cyan">&</span> AI-powered defense
+              <span className="text-matrix-green font-mono">[</span> M.Tech CSE @ IIIT Delhi •
+              eBPF/NDR Packet Telemetry, VAPT &amp; AI-Powered Defense
               <span className="text-matrix-green font-mono"> ]</span>
             </p>
           </div>

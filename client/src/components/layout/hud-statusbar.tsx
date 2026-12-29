@@ -28,10 +28,13 @@ const HudStatusbar = () => {
           LIVE
         </span>
         <span className="text-slate-500 hidden sm:inline">
-          ENC:<span className="text-neon-cyan">AES-256</span>
+          IFACE:<span className="text-matrix-green">wg0</span>
         </span>
         <span className="text-slate-500 hidden md:inline">
-          THREAT:<span className="text-warning-orange">LOW</span>
+          ENC:<span className="text-neon-cyan">AES-256-GCM</span>
+        </span>
+        <span className="text-slate-500 hidden lg:inline">
+          PROTO:<span className="text-warning-orange">TLS1.3/PQC</span>
         </span>
       </div>
 

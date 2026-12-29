@@ -24,7 +24,7 @@ export interface BlogPost {
 export interface Skill {
   name: string;
   level: number;
-  category: "programming" | "security" | "ai-ml" | "tools";
+  category: "programming" | "security" | "networking" | "ai-ml" | "tools";
 }
 
 export interface Certification {

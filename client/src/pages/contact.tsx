@@ -7,14 +7,21 @@ const CONTACT_METHODS = [
     color: "text-blue-400",
     bg: "bg-blue-500/20 border-blue-500/30",
     label: "Email",
-    value: "bhargav.jani@cybersec.dev",
+    value: "bhargav24115@iiitd.ac.in",
+  },
+  {
+    icon: "fa-phone-alt",
+    color: "text-cyan-400",
+    bg: "bg-cyan-500/20 border-cyan-500/30",
+    label: "Phone",
+    value: "+91-7984886473",
   },
   {
     icon: "fa-map-marker-alt",
     color: "text-green-400",
     bg: "bg-green-500/20 border-green-500/30",
     label: "Location",
-    value: "San Francisco, CA",
+    value: "New Delhi, India (IIIT Delhi)",
   },
   {
     icon: "fa-clock",
@@ -41,11 +48,11 @@ const SOCIALS = [
     handle: "/in/bhargav-jani-77334319b",
   },
   {
-    href: "https://twitter.com",
-    icon: "fab fa-twitter",
-    color: "text-cyan-400",
-    name: "Twitter",
-    handle: "@alexsec_",
+    href: "mailto:bhargav24115@iiitd.ac.in",
+    icon: "fas fa-envelope",
+    color: "text-matrix-green",
+    name: "Direct Mail",
+    handle: "bhargav24115@iiitd.ac.in",
   },
   {
     href: "/resume.pdf",
@@ -58,10 +65,10 @@ const SOCIALS = [
 ];
 
 const QUICK_STATS = [
-  { value: "150+", label: "Projects" },
-  { value: "50+", label: "CTF Solves" },
-  { value: "5", label: "Years Experience" },
-  { value: "98%", label: "Success Rate" },
+  { value: "10+", label: "Security & AI Systems" },
+  { value: "50+", label: "Vulns Identified" },
+  { value: "4", label: "Internships" },
+  { value: "ARES", label: "Research Paper" },
 ];
 
 const Contact = () => {

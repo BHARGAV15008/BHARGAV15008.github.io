@@ -5,41 +5,42 @@ import PageHeader from "@/components/layout/page-header";
 
 const RANKINGS = [
   {
-    icon: "fa-flag",
-    color: "text-green-400",
+    icon: "fa-university",
+    color: "text-matrix-green",
     bg: "bg-green-500/20 border-green-500/30",
-    name: "TryHackMe",
-    sub: "Top 1% Global Ranking",
-    value: "98,247 pts",
+    name: "IIIT Delhi — M.Tech CSE",
+    sub: "Network & System Security, Cryptography, ML",
+    value: "2024 – 2026",
   },
   {
-    icon: "fa-cube",
-    color: "text-red-400",
-    bg: "bg-red-500/20 border-red-500/30",
-    name: "HackTheBox",
-    sub: "Pro Hacker Rank",
-    value: "47 Boxes",
+    icon: "fa-graduation-cap",
+    color: "text-cyan-400",
+    bg: "bg-cyan-500/20 border-cyan-500/30",
+    name: "MBIT, Anand — B.E. CSE",
+    sub: "Cybersecurity, Digital Forensics, AI & ML",
+    value: "CGPA 8.2",
   },
   {
-    icon: "fa-chart-bar",
-    color: "text-blue-400",
-    bg: "bg-blue-500/20 border-blue-500/30",
-    name: "Kaggle",
-    sub: "Expert Level",
-    value: "Bronze Medal",
+    icon: "fa-file-alt",
+    color: "text-purple-400",
+    bg: "bg-purple-500/20 border-purple-500/30",
+    name: "ARES Conference Paper",
+    sub: "Cryptojacking Detection under Anonymity Tools",
+    value: "Accepted",
   },
 ];
 
 const BOUNTY_STATS = [
-  { value: "23", label: "Valid Reports" },
-  { value: "$12,450", label: "Total Bounties" },
-  { value: "7", label: "Critical Vulns" },
-  { value: "15", label: "Programs" },
+  { value: "50+", label: "Vulns Found" },
+  { value: "9.45M+", label: "Pkts Analyzed" },
+  { value: "398", label: "SOC Tests" },
+  { value: "95%", label: "CV Accuracy" },
 ];
 
 const Skills = () => {
   const programmingSkills = skills.filter(s => s.category === "programming");
   const securitySkills = skills.filter(s => s.category === "security");
+  const networkingSkills = skills.filter(s => s.category === "networking");
   const aiMlSkills = skills.filter(s => s.category === "ai-ml");
 
   return (
@@ -89,6 +90,22 @@ const Skills = () => {
                 </div>
               </div>
 
+              {/* Networking & Protocols */}
+              <div className="card-cyber clip-cyber p-6">
+                <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
+                  <i className="fas fa-network-wired text-neon-cyan mr-2.5"></i>
+                  Networking &amp; Packet Telemetry
+                </h4>
+                <div className="grid grid-cols-2 gap-3">
+                  {networkingSkills.map((skill, index) => (
+                    <div key={index} className="flex items-center space-x-2 font-mono text-sm text-slate-300">
+                      <div className="w-1.5 h-1.5 bg-neon-cyan rounded-full shadow-[0_0_6px_rgba(45,212,191,0.8)]"></div>
+                      <span>{skill.name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
               {/* AI/ML Technologies */}
               <div className="card-cyber clip-cyber p-6">
                 <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
@@ -128,11 +145,11 @@ const Skills = () => {
                 </div>
               </div>
 
-              {/* Platform Rankings */}
+              {/* Education & Research */}
               <div className="card-cyber clip-cyber p-6">
                 <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
-                  <i className="fas fa-trophy text-yellow-400 mr-2.5"></i>
-                  Platform Rankings
+                  <i className="fas fa-graduation-cap text-yellow-400 mr-2.5"></i>
+                  Education &amp; Research
                 </h4>
                 <div className="space-y-4">
                   {RANKINGS.map((rank) => (
@@ -154,11 +171,11 @@ const Skills = () => {
                 </div>
               </div>
 
-              {/* Bug Bounty Stats */}
+              {/* Engineering & Research Metrics */}
               <div className="card-cyber clip-cyber p-6">
                 <h4 className="font-semibold font-hud tracking-wide mb-4 flex items-center text-slate-200">
-                  <i className="fas fa-bug text-red-400 mr-2.5"></i>
-                  Bug Bounty Statistics
+                  <i className="fas fa-chart-line text-matrix-green mr-2.5"></i>
+                  Engineering &amp; Research Metrics
                 </h4>
                 <div className="grid grid-cols-2 gap-3">
                   {BOUNTY_STATS.map((stat) => (
