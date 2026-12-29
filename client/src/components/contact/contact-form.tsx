@@ -23,13 +23,32 @@ const ContactForm = () => {
   });
 
   const mutation = useMutation({
-    mutationFn: (data: ContactFormType) =>
-      apiRequest("POST", "/api/contact", data),
-    onSuccess: () => {
-      toast({
-        title: "Transmission complete!",
-        description: "Encrypted message delivered — I'll respond within 24h.",
-      });
+    mutationFn: async (data: ContactFormType) => {
+      try {
+        await apiRequest("POST", "/api/contact", data);
+        return { mode: "api" as const };
+      } catch (err) {
+        // Static hosting fallback (e.g. GitHub Pages where no Express backend exists)
+        const subject = encodeURIComponent(`[Portfolio] ${data.subject}`);
+        const body = encodeURIComponent(
+          `Name: ${data.name}\nEmail: ${data.email}\n\n${data.message}`
+        );
+        window.location.href = `mailto:bhargavjani008@gmail.com?subject=${subject}&body=${body}`;
+        return { mode: "mailto" as const };
+      }
+    },
+    onSuccess: (result) => {
+      if (result.mode === "mailto") {
+        toast({
+          title: "Opening your email client...",
+          description: "Direct transmission prepared for bhargavjani008@gmail.com.",
+        });
+      } else {
+        toast({
+          title: "Transmission complete!",
+          description: "Encrypted message delivered — I'll respond within 24h.",
+        });
+      }
       form.reset();
     },
     onError: (error) => {
