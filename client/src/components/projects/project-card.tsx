@@ -30,6 +30,17 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
       {/* hover corner glow */}
       <div className="absolute -top-10 -right-10 w-24 h-24 bg-matrix-green/10 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
+      {project.imageUrl && (
+        <div className="mb-4 -mx-6 -mt-6 overflow-hidden border-b border-slate-800/80 bg-cyber-darker/80">
+          <img
+            src={project.imageUrl}
+            alt={project.title}
+            loading="lazy"
+            className="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+      )}
+
       <div className="flex items-start justify-between mb-4 relative">
         <div className="flex items-center space-x-3">
           <div className={`w-10 h-10 clip-cyber-sm border flex items-center justify-center ${categoryConfig.color}`}>
