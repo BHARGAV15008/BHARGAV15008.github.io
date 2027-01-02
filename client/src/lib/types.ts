@@ -7,6 +7,8 @@ export interface Project {
   githubUrl?: string;
   demoUrl?: string;
   imageUrl?: string;
+  details?: string;
+  screenshots?: string[];
   stars: number;
   featured: boolean;
 }
@@ -20,6 +22,7 @@ export interface BlogPost {
   readTime: number;
   publishedAt: string;
   imageUrl?: string;
+  screenshots?: string[];
 }
 
 export interface Skill {
