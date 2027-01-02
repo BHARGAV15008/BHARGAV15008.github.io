@@ -288,17 +288,6 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    id: "cyber-security-internship",
-    title: "Cyber Security Internship Toolkits (CFSS)",
-    description:
-      "Suite of six security simulation toolkits covering VAPT, Digital Forensics, OSINT Threat Actor Profiling, SIEM/SOC anomaly detection, and Cloud/Blockchain auditing.",
-    category: "security",
-    technologies: ["Python", "VAPT", "Digital Forensics", "OSINT", "SIEM/SOC", "MITRE ATT&CK"],
-    githubUrl: "https://github.com/BHARGAV15008/Cyber-Security-Internship",
-    stars: 27,
-    featured: false,
-  },
-  {
     id: "audio-video-annotation",
     title: "Audio-Video Annotation & Feature Tool",
     description:
@@ -363,22 +352,6 @@ export const projects: Project[] = [
     technologies: ["JavaScript", "Cryptography", "Security Tooling"],
     githubUrl: "https://github.com/BHARGAV15008/Cryptography-Resource-Manager",
     stars: 18,
-    featured: false,
-  },
-  {
-    id: "resume-format-iiitd",
-    title: "IIIT Delhi Interactive Resume Template",
-    description:
-      "Clean, customizable HTML/CSS/JS resume format tailored for IIIT Delhi engineering and cybersecurity placements.",
-    category: "systems",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    githubUrl: "https://github.com/BHARGAV15008/Resume-Format",
-    imageUrl: `${RAW_GH}/Resume-Format/main/images/screenshot1.png`,
-    screenshots: [
-      `${RAW_GH}/Resume-Format/main/images/screenshot1.png`,
-      `${RAW_GH}/Resume-Format/main/images/screenshot2.png`,
-    ],
-    stars: 24,
     featured: false,
   },
 ];
