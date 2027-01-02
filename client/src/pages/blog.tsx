@@ -4,7 +4,7 @@ import BlogCard from "@/components/blog/blog-card";
 import PageHeader from "@/components/layout/page-header";
 
 const Blog = () => {
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
   const displayedPosts = showAll ? blogPosts : blogPosts.slice(0, 6);
 
   return (

@@ -244,6 +244,143 @@ export const projects: Project[] = [
     stars: 48,
     featured: false,
   },
+  {
+    id: "ids-encrypted-traffic-ml",
+    title: "P22: Encrypted Traffic IDS (ML Pipeline)",
+    description:
+      "Machine learning Intrusion Detection System for encrypted network traffic (HTTPS, TLS, VPN) where traditional DPI fails, featuring invariance-driven feature engineering and adversarial robustness.",
+    details:
+      "Imported from BHARGAV15008/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-:\n\n• Addresses the 90%+ encrypted traffic blind spot using invariance-driven feature engineering, Random Forest / hybrid DL classifiers, and ROC/confusion matrix evaluation across 15s and 30s flow windows.",
+    category: "networking",
+    technologies: ["Python", "Scikit-Learn", "PyTorch", "Encrypted IDS", "TLS/VPN", "Feature Engineering"],
+    githubUrl: "https://github.com/BHARGAV15008/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-",
+    imageUrl: `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/encrypted_traffic_classification.png`,
+    screenshots: [
+      `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/encrypted_traffic_classification.png`,
+      `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/ml_project_pipeline.png`,
+      `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/04_Source_Code/test_results/visualizations/roc_curves_RandomForest_A1_30s.png`,
+    ],
+    stars: 42,
+    featured: false,
+  },
+  {
+    id: "flow-pattern-crypto-classification",
+    title: "Flow Pattern & Crypto Flow Classification",
+    description:
+      "Hierarchical ML pipeline over 25+ GB of imbalanced network flow logs (~2,076:1 ratio) achieving 97.13% F1, 88.02% Macro F1 (11-class), and 98.80% Zero-Knowledge ROC-AUC.",
+    details:
+      "Imported from BHARGAV15008/Flow-Pattern-and-Cryptocurrency-Flow-Classification-in-Network-Traffics:\n\n• Chunked float32 streaming pipeline within a 12 GB RAM budget using 40 bidirectional/rate/ratio flow features.",
+    category: "data-science",
+    technologies: ["Python", "XGBoost", "Scikit-Learn", "NumPy", "Pandas", "Flow Forensics"],
+    githubUrl: "https://github.com/BHARGAV15008/Flow-Pattern-and-Cryptocurrency-Flow-Classification-in-Network-Traffics",
+    stars: 39,
+    featured: false,
+  },
+  {
+    id: "corporate-risk-360",
+    title: "360° Corporate Risk & Security Audit",
+    description:
+      "Automated, open-source framework for assessing corporate vulnerabilities, compliance, and physical/digital security risks across OSINT and Cloud IAM.",
+    category: "security",
+    technologies: ["Python", "OSINT", "Cloud IAM", "Compliance", "Risk Assessment"],
+    githubUrl: "https://github.com/BHARGAV15008/360-Corporate-Risk-Security-Audit",
+    stars: 29,
+    featured: false,
+  },
+  {
+    id: "cyber-security-internship",
+    title: "Cyber Security Internship Toolkits (CFSS)",
+    description:
+      "Suite of six security simulation toolkits covering VAPT, Digital Forensics, OSINT Threat Actor Profiling, SIEM/SOC anomaly detection, and Cloud/Blockchain auditing.",
+    category: "security",
+    technologies: ["Python", "VAPT", "Digital Forensics", "OSINT", "SIEM/SOC", "MITRE ATT&CK"],
+    githubUrl: "https://github.com/BHARGAV15008/Cyber-Security-Internship",
+    stars: 27,
+    featured: false,
+  },
+  {
+    id: "audio-video-annotation",
+    title: "Audio-Video Annotation & Feature Tool",
+    description:
+      "Automated video & audio analysis tool that tracks objects across frames with exact entry/exit timestamps and extracts Mel-Frequency Cepstral Coefficients (MFCCs).",
+    category: "ai-ml",
+    technologies: ["Python", "DeepSORT", "OpenCV", "Librosa", "MFCC", "PyTorch"],
+    githubUrl: "https://github.com/BHARGAV15008/Annotation_tool",
+    stars: 31,
+    featured: false,
+  },
+  {
+    id: "google-landmark-detection",
+    title: "Google Landmark Detection System",
+    description:
+      "AI-powered landmark recognition platform achieving 95% accuracy using reverse visual image search, SIFT/ORB feature matching, and CNN classification.",
+    category: "ai-ml",
+    technologies: ["Python", "PyTorch", "TensorFlow", "Computer Vision", "AWS EC2", "Kubernetes"],
+    githubUrl: "https://github.com/BHARGAV15008/Google-Landmark-Detection",
+    stars: 28,
+    featured: false,
+  },
+  {
+    id: "finautojobs-portal",
+    title: "FinAutojobs — Automated Job Portal",
+    description:
+      "Full-stack JavaScript job portal application deployed live on Vercel with automated job discovery and filtering workflows.",
+    category: "systems",
+    technologies: ["JavaScript", "React", "Node.js", "Vercel"],
+    githubUrl: "https://github.com/BHARGAV15008/FinAutojobs-A-Job-Portal",
+    demoUrl: "https://fin-autojobs-a-job-portal.vercel.app",
+    stars: 22,
+    featured: false,
+  },
+  {
+    id: "astronomical-event-sim",
+    title: "Astronomical Event Simulator",
+    description:
+      "Interactive celestial mechanics & physics simulation tool calculating orbital trajectories, solar/lunar eclipses, and planetary transits.",
+    category: "data-science",
+    technologies: ["Python", "Jupyter", "Numerical Simulation", "Data Visualization"],
+    githubUrl: "https://github.com/BHARGAV15008/Astronomical-Event-Simulation",
+    stars: 20,
+    featured: false,
+  },
+  {
+    id: "gcloud-microservice-analysis",
+    title: "Google Cloud Microservice E-Commerce Analysis",
+    description:
+      "Distributed Go/cloud-native e-commerce microservice architecture instrumentation and performance analysis on Google Cloud.",
+    category: "systems",
+    technologies: ["Go", "Google Cloud", "Microservices", "Kubernetes"],
+    githubUrl: "https://github.com/BHARGAV15008/Google-cloud-microservice-demo-for-e-commerce-Analysis",
+    stars: 19,
+    featured: false,
+  },
+  {
+    id: "cryptography-resource-manager",
+    title: "Cryptography Resource Manager",
+    description:
+      "JavaScript cryptographic tooling and resource management utility for secure key handling and cipher workflows.",
+    category: "security",
+    technologies: ["JavaScript", "Cryptography", "Security Tooling"],
+    githubUrl: "https://github.com/BHARGAV15008/Cryptography-Resource-Manager",
+    stars: 18,
+    featured: false,
+  },
+  {
+    id: "resume-format-iiitd",
+    title: "IIIT Delhi Interactive Resume Template",
+    description:
+      "Clean, customizable HTML/CSS/JS resume format tailored for IIIT Delhi engineering and cybersecurity placements.",
+    category: "systems",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    githubUrl: "https://github.com/BHARGAV15008/Resume-Format",
+    imageUrl: `${RAW_GH}/Resume-Format/main/images/screenshot1.png`,
+    screenshots: [
+      `${RAW_GH}/Resume-Format/main/images/screenshot1.png`,
+      `${RAW_GH}/Resume-Format/main/images/screenshot2.png`,
+    ],
+    stars: 24,
+    featured: false,
+  },
 ];
 
 export const blogPosts: BlogPost[] = [
@@ -356,6 +493,80 @@ export const blogPosts: BlogPost[] = [
     screenshots: [
       `${RAW_GH}/BHARGAV15008.github.io/master/docs/images/hero-banner.svg`,
       `${RAW_GH}/BHARGAV15008.github.io/master/docs/images/terminal-demo.svg`,
+    ],
+  },
+  {
+    id: "hs-soc-console-kernel-dive",
+    title: "HS-SOC Operations Console: Kernel Telemetry & L2–L7 Inspection",
+    excerpt:
+      "From HS-SOC-Operations-Console: unified network & security operations with Kernel Inspector, Connected Agents fleet, MITRE coverage matrix, and custom Dashboard Builder.",
+    content:
+      "Imported from BHARGAV15008/HS-SOC-Operations-Console:\n\n• Real-time Kernel Inspector paired with L2–L7 deep network scanning and multi-tenant cloud architecture.\n• Includes live Network Topology, Connected Agents monitoring, Alert Triage, MITRE ATT&CK coverage heatmaps, and a drag-and-drop Dashboard Builder.",
+    category: "SOC / NOC",
+    readTime: 12,
+    publishedAt: "Dec 31, 2026",
+    imageUrl: `${RAW_GH}/HS-SOC-Operations-Console/main/download/screenshots/03-kernel-inspector.png`,
+    screenshots: [
+      `${RAW_GH}/HS-SOC-Operations-Console/main/download/screenshots/02-executive-overview.png`,
+      `${RAW_GH}/HS-SOC-Operations-Console/main/download/screenshots/03-kernel-inspector.png`,
+      `${RAW_GH}/HS-SOC-Operations-Console/main/download/screenshots/06-alert-triage.png`,
+      `${RAW_GH}/HS-SOC-Operations-Console/main/download/screenshots/07-topology.png`,
+      `${RAW_GH}/HS-SOC-Operations-Console/main/download/screenshots/10-mitre-coverage.png`,
+    ],
+  },
+  {
+    id: "enterprise-soc-build-program-dive",
+    title: "Enterprise SOC Build Program: Wazuh HA, Elastic, Sigma & SOAR",
+    excerpt:
+      "From Enterprise-SOC-Build-Program (SOC-EN-2026-01): scaling a reference SOC/NOC to 5,000–25,000 endpoints across hybrid on-prem + AWS/Azure.",
+    content:
+      "Imported from BHARGAV15008/Enterprise-SOC-Build-Program:\n\n• Combines Wazuh HA, Elasticsearch/Kibana, Sigma rule health monitoring, automated SOAR playbooks, AIOps anomaly console, and compliance reporting.\n• Next.js 16 + Cytoscape.js dashboard covering 11 dedicated operational views (D1–D11).",
+    category: "SECURITY",
+    readTime: 13,
+    publishedAt: "Dec 31, 2026",
+    imageUrl: `${RAW_GH}/Enterprise-SOC-Build-Program/main/docs/screenshots/01-executive-overview.png`,
+    screenshots: [
+      `${RAW_GH}/Enterprise-SOC-Build-Program/main/docs/screenshots/01-executive-overview.png`,
+      `${RAW_GH}/Enterprise-SOC-Build-Program/main/docs/screenshots/02-soc-operations.png`,
+      `${RAW_GH}/Enterprise-SOC-Build-Program/main/docs/screenshots/04-threat-hunter.png`,
+      `${RAW_GH}/Enterprise-SOC-Build-Program/main/docs/screenshots/06-mitre-coverage.png`,
+      `${RAW_GH}/Enterprise-SOC-Build-Program/main/docs/screenshots/08-aiops-console.png`,
+    ],
+  },
+  {
+    id: "dhiyami-personal-ai-dive",
+    title: "Dhiyami: Personal AI, Voice Studio & Ops Swarm (Tauri 2)",
+    excerpt:
+      "From Dhiyami-A-Personal-Assisstant: multi-engine local inference, 91 permissioned tools, voice cloning + face liveness, and MediaPipe gesture control.",
+    content:
+      "Imported from BHARGAV15008/Dhiyami-A-Personal-Assisstant:\n\n• Local-first personal AI platform combining Python, Next.js 16, React 19, TypeScript, Rust/Tauri 2, and SQLite.\n• Features Voice Studio (internet-grounded TTS + voice cloning), Ops Swarm security studio, MediaPipe gesture/liveness sessions, and 118 automated tests.",
+    category: "AI/ML",
+    readTime: 11,
+    publishedAt: "Dec 24, 2026",
+    imageUrl: `${RAW_GH}/Dhiyami-A-Personal-Assisstant/main/assets/dhiyami-banner.png`,
+    screenshots: [
+      `${RAW_GH}/Dhiyami-A-Personal-Assisstant/main/assets/dhiyami-banner.png`,
+      `${RAW_GH}/Dhiyami-A-Personal-Assisstant/main/assets/screenshots/dhiyami-hud.png`,
+      `${RAW_GH}/Dhiyami-A-Personal-Assisstant/main/assets/screenshots/voice-studio-internet.png`,
+      `${RAW_GH}/Dhiyami-A-Personal-Assisstant/main/assets/screenshots/ops-swarm-report.png`,
+      `${RAW_GH}/Dhiyami-A-Personal-Assisstant/main/assets/screenshots/ops-swarm-agents.png`,
+    ],
+  },
+  {
+    id: "ids-encrypted-traffic-ml-dive",
+    title: "Encrypted Traffic IDS: Solving the 90%+ HTTPS/TLS/VPN Blind Spot",
+    excerpt:
+      "From IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-: invariance-driven feature engineering, Random Forest / DL classification, and ROC analysis.",
+    content:
+      "Imported from BHARGAV15008/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-:\n\n• Addresses encrypted communication protocols (HTTPS, TLS, VPN) where payload-based DPI fails.\n• Evaluates 15s and 30s flow windows with normalized confusion matrices, feature importance rankings, learning curves, and ROC-AUC visualizations.",
+    category: "NETWORKING",
+    readTime: 12,
+    publishedAt: "Dec 7, 2025",
+    imageUrl: `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/encrypted_traffic_classification.png`,
+    screenshots: [
+      `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/encrypted_traffic_classification.png`,
+      `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/ml_project_pipeline.png`,
+      `${RAW_GH}/IDS-for-Encrypted-Traffic-with-ML-Encrypted-IDS-/main/04_Source_Code/test_results/visualizations/roc_curves_RandomForest_A1_30s.png`,
     ],
   },
 ];
